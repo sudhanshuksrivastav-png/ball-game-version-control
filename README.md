@@ -1,1 +1,1 @@
-Ben worked on coding features like the coin system.
+Main contributor: Sudhanshu
